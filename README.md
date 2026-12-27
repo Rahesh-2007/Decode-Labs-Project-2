@@ -42,8 +42,8 @@ A RESTful Student Management API built with **Java 17** and **Spring Boot 3.4.5*
 
 1. Clone or open the repository:
    ```powershell
-   git clone <your-repository-url>
-   cd Decode-week2
+   git clone https://github.com/Rahesh-2007/Decode-Labs-Project-2.git
+   cd Decode-Labs-Project-2
    ```
 2. Verify Java 17 is active:
    ```powershell
@@ -73,10 +73,10 @@ On startup, `InMemoryStudentRepository` seeds 3 sample students with IDs `1`, `2
 ## Project Folder Structure
 
 ```text
-Decode-week2/
+Decode-Labs-Project-2/
 ├── .mvn/wrapper/
 │   └── maven-wrapper.properties
-├── screenshots/                     # Place your Postman & test screenshots here
+├── screenshots/                     # PowerShell API & Maven test verification screenshots
 ├── src/
 │   ├── main/
 │   │   ├── java/com/student/api/
@@ -303,12 +303,12 @@ Run the full Maven test suite:
 
 ## Screenshots
 
-Capture and save your verification screenshots in the `screenshots/` folder before submitting:
+Verification screenshots to capture and store in the `screenshots/` folder:
 
-1. `01-maven-test-pass.png` — Terminal output of `.\mvnw.cmd test` showing all 10 tests passing.
-2. `02-get-all-students.png` — Postman `GET /api/students` (`200 OK`).
-3. `03-get-student-by-id.png` — Postman `GET /api/students/1` (`200 OK`).
-4. `04-post-create-student.png` — Postman `POST /api/students` (`201 Created`).
-5. `05-post-validation-error.png` — Postman `POST /api/students` with invalid fields (`400 Bad Request`) or duplicate `registerNumber`/`email` (`409 Conflict`).
-6. `06-put-update-student.png` — Postman `PUT /api/students/{id}` (`200 OK`).
-7. `07-delete-student.png` — Postman `DELETE /api/students/{id}` (`200 OK`) and `404 Not Found` on subsequent `GET`.
+1. `01-get-all-students.png` — PowerShell `GET /api/students` (`200 OK`) returning all students.
+2. `02-get-student-by-id.png` — PowerShell `GET /api/students/1` (`200 OK`) returning a single student by ID.
+3. `03-post-create-student.png` — PowerShell `POST /api/students` (`201 Created`) registering a new student.
+4. `04-put-update-student.png` — PowerShell `PUT /api/students/{id}` (`200 OK`) updating student details.
+5. `05-delete-student.png` — PowerShell `DELETE /api/students/{id}` (`200 OK`) deleting a student.
+6. `06-validation-error.png` — PowerShell `POST /api/students` with invalid input (`400 Bad Request`) or duplicate `registerNumber`/`email` (`409 Conflict`).
+7. `07-maven-test-pass.png` — PowerShell output of `.\mvnw.cmd test` showing all 10 Maven tests passing.
